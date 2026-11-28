@@ -1,0 +1,3 @@
+Model,CV Accuracy,CV AUC,Best Hyperparameters
+Random Forest,0.7345,0.8272,"{'rf__max_depth': 10, 'rf__min_samples_split': 5, 'rf__n_estimators': 200}"
+Gradient Boosting,0.8671,0.831,"{'gb__learning_rate': 0.1, 'gb__max_depth': 3, 'gb__n_estimators': 200}"
