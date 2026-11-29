@@ -21,9 +21,13 @@ ds4021_finalproject/
 │   ├── X_report.csv       Reporting-set features (20%, 50,736 rows), held out
 │   └── y_report.csv       Reporting-set labels, held out
 ├── NOTEBOOKS/
-│   ├── 01_descriptive_analysis.ipynb
-│   └── (individual model notebooks and final evaluation)
+│   ├── 01_descriptive_analysis.ipynb              Descriptive analysis (Nathaniel)
+│   ├── ensemble_methods.ipynb                     Bagging + boosting models (Macy)
+│   ├── nathaniel_logistic_regression_svm.ipynb    Penalized logistic regression + SVM (Nathaniel)
+│   └── (neural network notebook and final evaluation, to be added)
 └── OUTPUT/                Saved figures and tables
+    ├── nhorton06_linear_svm_results.csv           CV results, logistic regression + SVM
+    └── macyrm_ensemble_results.csv                CV results, random forest + gradient boosting
 ```
 
 ### Group Member Responsibilities
