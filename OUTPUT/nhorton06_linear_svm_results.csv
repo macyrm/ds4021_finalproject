@@ -1,0 +1,3 @@
+Model,CV Accuracy,CV AUC,Best Hyperparameters
+Penalized Logistic Regression,0.732,0.8233,"{'model__C': 0.001, 'model__l1_ratio': 0.0}"
+RBF SVM (Nystroem),0.7222,0.8307,"{'kernel__gamma': 0.01, 'model__C': 0.1}"
