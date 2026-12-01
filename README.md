@@ -33,7 +33,7 @@ ds4021_finalproject/
 ### Group Member Responsibilities
 | Member | Individual modeling assignment | Group tasks |
 |---|---|---|
-| Nathaniel Horton | Penalized linear & SVM | Repo Formatting, Descriptive Analysis Notebook |
+| Nathaniel Horton | Penalized linear & SVM | Repo Formatting, Descriptive Analysis Notebook, Report Intro & Dataset Description |
 | Macy Moore | Bagging-type & boosting-type | TBD |
 | Ava Lawless | Neural network | TBD |
 
