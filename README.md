@@ -34,7 +34,7 @@ ds4021_finalproject/
 | Member | Individual modeling assignment | Group tasks |
 |---|---|---|
 | Nathaniel Horton | Penalized linear & SVM | Repo Formatting, Descriptive Analysis Notebook, Report Intro & Dataset Description |
-| Macy Moore | Bagging-type & boosting-type | TBD |
+| Macy Moore | Bagging-type & boosting-type | Repo Management, Linear and Ensemble Method Report Comparisons |
 | Ava Lawless | Neural network | TBD |
 
 ## Data
