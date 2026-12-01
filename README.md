@@ -1,12 +1,12 @@
 # Predicting Diabetes from Self-Reported Health Indicators
 
-DS 4021 final project. We train and compare machine learning models that predict diabetes from self-reported health, lifestyle and socioeconomic survey indicators, and identify which factors are most predictive.
+DS 4021 final project. We train and compare machine learning models that predict diabetes from self-reported health, lifestyle and socioeconomic survey indicators, and identify which model performs the best.
 
 ## Repository Contents
 
 ### Software and Platform
-- Python 3.x, Jupyter Notebook
-- Packages: pandas, numpy, scikit-learn, matplotlib, seaborn, PyTorch
+- Python 3.13.18, Jupyter Notebook
+- Packages: pandas, numpy, scikit-learn 1.6.1, matplotlib, seaborn, PyTorch
 - Operating system/environment: Windows 10/11 (VS Code, local) and Linux via Google Colab
 
 ### Documentation Map
