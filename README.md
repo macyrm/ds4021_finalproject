@@ -7,7 +7,7 @@ DS 4021 final project. We train and compare machine learning models that predict
 ### Software and Platform
 - Python 3.x, Jupyter Notebook
 - Packages: pandas, numpy, scikit-learn, matplotlib, seaborn, PyTorch
-- Operating system: Ubuntu (WSL) on Windows 11
+- Operating system/environment: Windows 10/11 (VS Code, local) and Linux via Google Colab
 
 ### Documentation Map
 ```
