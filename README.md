@@ -22,7 +22,7 @@ ds4021_finalproject/
 │   └── y_report.csv       Reporting-set labels, held out
 ├── NOTEBOOKS/
 │   ├── 01_descriptive_analysis.ipynb              Descriptive analysis (Nathaniel)
-│   ├── ensemble_methods.ipynb                     Bagging + boosting models (Macy)
+│   ├── macyrm_ensemble_methods.ipynb                     Bagging + boosting models (Macy)
 │   ├── nathaniel_logistic_regression_svm.ipynb    Penalized logistic regression + SVM (Nathaniel)
 │   └── (neural network notebook and final evaluation, to be added)
 └── OUTPUT/                Saved figures and tables
