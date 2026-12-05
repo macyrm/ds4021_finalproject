@@ -24,10 +24,15 @@ ds4021_finalproject/
 │   ├── 01_descriptive_analysis.ipynb              Descriptive analysis (Nathaniel)
 │   ├── macyrm_ensemble_methods.ipynb                     Bagging + boosting models (Macy)
 │   ├── nathaniel_logistic_regression_svm.ipynb    Penalized logistic regression + SVM (Nathaniel)
-│   └── (neural network notebook and final evaluation, to be added)
-└── OUTPUT/                Saved figures and tables
+│   ├── ava_neural_network.ipynb                   Neural network in PyTorch (Ava)
+│   └── (final evaluation, to be added)
+└── OUTPUT/                Saved tables and model outputs
     ├── nhorton06_linear_svm_results.csv           CV results, logistic regression + SVM
-    └── macyrm_ensemble_results.csv                CV results, random forest + gradient boosting
+    ├── macyrm_ensemble_results.csv                CV results, random forest + gradient boosting
+    ├── ava_nn_tuning_results.csv                  CV results for each neural network configuration
+    ├── ava_nn_best_per_fold.csv                   Per-fold metrics for the best neural network
+    ├── ava_nn_oof_predictions.csv                 Out-of-fold predictions for the best neural network
+    └── ava_nn_final_model.pt                      Final neural network weights
 ```
 
 ### Group Member Responsibilities
@@ -35,9 +40,11 @@ ds4021_finalproject/
 |---|---|---|
 | Nathaniel Horton | Penalized linear & SVM | Repo Formatting, Descriptive Analysis Notebook, Report Intro & Dataset Description |
 | Macy Moore | Bagging-type & boosting-type | Repo Management, Linear and Ensemble Method Report Comparisons |
-| Ava Lawless | Neural network | Neural Network |
+| Ava Lawless | Neural network | Neural network, Final evaluation notebook, Model discussion/comparison |
 
 ## Data
 Source: [Diabetes Health Indicators Dataset](https://www.kaggle.com/datasets/alexteboul/diabetes-health-indicators-dataset) on Kaggle, a cleaned subset of the CDC's 2015 BRFSS survey. We use `diabetes_binary_health_indicators_BRFSS2015.csv` (253,680 rows, 21 features).
 
 `split_data.py` makes an 80/20 split stratified on `Diabetes_binary` with `random_state=42`. The reporting set (`Data/X_report.csv`, `Data/y_report.csv`) was created in the prerequisite assignment and has not been opened or regenerated since. It is used only in the final evaluation notebook. All modeling uses `Data/X_train.csv` and `Data/y_train.csv`.
+
+**Run Order**: descriptive notebook, the 3 model notebooks (any order), then the final evaluation notebook
