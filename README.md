@@ -40,7 +40,7 @@ ds4021_finalproject/
 |---|---|---|
 | Nathaniel Horton | Penalized linear & SVM | Repo Formatting, Descriptive Analysis Notebook, Report Intro & Dataset Description |
 | Macy Moore | Bagging-type & boosting-type | Repo Management, Linear and Ensemble Method Report Comparisons |
-| Ava Lawless | Neural network | Neural network, Final evaluation notebook, Model discussion/comparison |
+| Ava Lawless | Neural network | Neural Network, Final Evaluation Notebook, Model Discussion/Comparison |
 
 ## Data
 Source: [Diabetes Health Indicators Dataset](https://www.kaggle.com/datasets/alexteboul/diabetes-health-indicators-dataset) on Kaggle, a cleaned subset of the CDC's 2015 BRFSS survey. We use `diabetes_binary_health_indicators_BRFSS2015.csv` (253,680 rows, 21 features).
