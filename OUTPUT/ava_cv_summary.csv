@@ -1,2 +1,0 @@
-model,best_params,pr_auc_mean,pr_auc_std,roc_auc_mean,roc_auc_std,recall_mean,recall_std,precision_mean,precision_std,f1_mean,f1_std,balanced_acc_mean,balanced_acc_std,accuracy_mean,accuracy_std
-Neural network (PyTorch MLP),"{""hidden_sizes"": [128, 64, 32], ""dropout"": 0.0, ""lr"": 0.0003, ""weight_decay"": 0.0001, ""use_pos_weight"": true}",0.4337,0.007,0.8305,0.0022,0.8054,0.0082,0.3017,0.0029,0.439,0.0023,0.7518,0.0016,0.7131,0.0048
