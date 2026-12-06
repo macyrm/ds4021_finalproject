@@ -13,7 +13,7 @@ DS 4021 final project. We train and compare machine learning models that predict
 ```
 ds4021_finalproject/
 ├── README.md              This file
-├── final_report.pdf       Final report (to be added)
+├── final_report.pdf       Final report
 ├── split_data.py          Creates the train/reporting split
 ├── Data/
 │   ├── X_train.csv        Training features (80%, 202,944 rows)
@@ -22,10 +22,10 @@ ds4021_finalproject/
 │   └── y_report.csv       Reporting-set labels, held out
 ├── NOTEBOOKS/
 │   ├── 01_descriptive_analysis.ipynb              Descriptive analysis (Nathaniel)
-│   ├── macyrm_ensemble_methods.ipynb                     Bagging + boosting models (Macy)
+│   ├── macyrm_ensemble_methods.ipynb              Bagging + boosting models (Macy)
 │   ├── nathaniel_logistic_regression_svm.ipynb    Penalized logistic regression + SVM (Nathaniel)
 │   ├── ava_neural_network.ipynb                   Neural network in PyTorch (Ava)
-│   └── (final evaluation, to be added)
+│   └── final_model.ipynb                          Final evaluation of the selected model on the reporting set (Ava)
 └── OUTPUT/                Saved tables and model outputs
     ├── nhorton06_linear_svm_results.csv           CV results, logistic regression + SVM
     ├── macyrm_ensemble_results.csv                CV results, random forest + gradient boosting
