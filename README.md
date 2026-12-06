@@ -29,10 +29,11 @@ ds4021_finalproject/
 └── OUTPUT/                Saved tables and model outputs
     ├── nhorton06_linear_svm_results.csv           CV results, logistic regression + SVM
     ├── macyrm_ensemble_results.csv                CV results, random forest + gradient boosting
-    ├── ava_nn_tuning_results.csv                  CV results for each neural network configuration
-    ├── ava_nn_best_per_fold.csv                   Per-fold metrics for the best neural network
-    ├── ava_nn_oof_predictions.csv                 Out-of-fold predictions for the best neural network
-    └── ava_nn_final_model.pt                      Final neural network weights
+    ├── nn_tuning_results.csv                  CV results for each neural network configuration
+    ├── nn_best_per_fold.csv                   Per-fold metrics for the best neural network
+    ├── nn_oof_predictions.csv                 Out-of-fold predictions for the best neural network
+    ├── nn_cv_summary.csv                      CV results, neural network
+    └── nn_final_model.pt                      Final neural network weights
 ```
 
 ### Group Member Responsibilities
