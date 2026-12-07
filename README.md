@@ -33,7 +33,9 @@ ds4021_finalproject/
     ├── nn_best_per_fold.csv                   Per-fold metrics for the best neural network
     ├── nn_oof_predictions.csv                 Out-of-fold predictions for the best neural network
     ├── nn_cv_summary.csv                      CV results, neural network
-    └── nn_final_model.pt                      Final neural network weights
+    ├── nn_final_model.pt                      Final neural network weights
+    ├── group_cv_comparison.csv                CV metrics for all 5 models
+    └── final_model_report_metrics.csv         Selected model's CV vs reporting set metrics
 ```
 
 ### Group Member Responsibilities
