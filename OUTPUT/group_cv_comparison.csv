@@ -1,6 +1,6 @@
-model,class_weighted,roc_auc,roc_auc_sd,pr_auc,pr_auc_sd,recall,precision,f1,balanced_acc,accuracy,notebook
-Gradient Boosting,False,0.831,0.0018,,,0.1769,0.5754,0.2705,,0.8671,Moore
-RBF SVM (Nystroem),True,0.8307,0.002,0.433,0.006,0.793,0.307,0.443,0.752,0.722,Horton
-Neural network (MLP),True,0.8305,0.0022,0.4337,0.007,0.8054,0.3017,0.439,0.7518,0.7131,Lawless
-Random Forest,True,0.8272,0.0022,,,0.7675,0.3145,0.4461,,0.7345,Moore
-Penalized LR (Ridge),True,0.8233,0.001,0.407,0.004,0.765,0.312,0.443,0.746,0.732,Horton
+model,class_weighted,roc_auc,roc_auc_sd,pr_auc,pr_auc_sd,recall,precision,f1,balanced_acc,accuracy,notebook,best_hyperparameters
+Gradient Boosting,False,0.831,0.0018,,,0.1769,0.5754,0.2705,,0.8671,Moore,"learning_rate=0.1, max_depth=3, n_estimators=200"
+RBF SVM (Nystroem),True,0.8307,0.002,0.433,0.006,0.793,0.307,0.443,0.752,0.722,Horton,"gamma=0.01, C=0.1, 500 Nystroem components"
+Neural network (MLP),True,0.8305,0.0022,0.4337,0.007,0.8054,0.3017,0.439,0.7518,0.7131,Lawless,"hidden_sizes=[128, 64, 32], dropout=0, lr=0.0003, weight_decay=0.0001, pos_weight=True"
+Random Forest,True,0.8272,0.0022,,,0.7675,0.3145,0.4461,,0.7345,Moore,"max_depth=10, min_samples_split=5, n_estimators=200"
+Penalized LR (Ridge),True,0.8233,0.001,0.407,0.004,0.765,0.312,0.443,0.746,0.732,Horton,"Ridge (l1_ratio=0), C=0.001"
